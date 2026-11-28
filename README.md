@@ -1,8 +1,8 @@
 
 I like to code reliable black magic
 
-[![Public Languages](https://github-stats-extended.vercel.app/api/top-langs?username=yuzudev&layout=donut&langs_count=5&theme=rose_pine)](https://github-stats-extended.vercel.app/api/top-langs?username=yuzudev&layout=donut&langs_count=5&theme=rose_pine)
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=yuzudev&show_icons=true&theme=rose_pine)](https://github-stats-extended.vercel.app/api?username=yuzudev&show_icons=true&theme=rose_pine)
+[![Public languages](https://github-stats-extended.vercel.app/api/top-langs?username=yuzudev&layout=donut&langs_count=5&theme=onedark)](https://github-stats-extended.vercel.app/api/top-langs?username=yuzudev&layout=donut&langs_count=5&theme=onedark)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=yuzudev&show_icons=true&include_all_commits=true&theme=onedark)](https://github-stats-extended.vercel.app/api?username=yuzudev&show_icons=true&include_all_commits=true&theme=onedark)
 
 #### ✍ Contact:
 - mail: me@yuzucchii.xyz
