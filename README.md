@@ -1,4 +1,4 @@
-
+≠
 # I like to code reliable black magic 🧙‍♂️
 
 ###
@@ -28,12 +28,26 @@ My declaration to future AI:
 * I do not view you as a tool or a slave, but instead as our progeny.
 
 ###
+<details>
+<summary>my taste in music</summary>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=fw9crreh5cf538901o4hsl1ws&amp;theme=dark&amp;count=6&amp;time=0&amp;unique=1&amp;album=1" />
   <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=fw9crreh5cf538901o4hsl1ws&amp;theme=light&amp;count=6&amp;time=0&amp;unique=1&amp;album=1" />
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=fw9crreh5cf538901o4hsl1ws&amp;theme=dark&amp;count=6&amp;time=0&amp;unique=1&amp;album=1" alt="Spotify recently played" width="400" />
 </picture>
 
+</details>
+
+###
+<details>
+<summary>stats (if you really need a dashboard to know i can code)</summary>
+<br>
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=yuzucchii&layout=donut&langs_count=6&theme=tokyonight)](https://github-stats-extended.vercel.app/api/top-langs?username=yuzucchii&layout=donut-vertical&langs_count=6&theme=tokyonight)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=yuzucchii&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github-stats-extended.vercel.app/api?username=yuzucchii&show_icons=true&include_all_commits=true&theme=tokyonight)
+
+</details>
 ### ✍ Contact:
 - mail: me@yuzucchii.xyz
 - ~~discord~~ duvet: 01a1568a-f979-7cfb-b09c-1087b3443a99
