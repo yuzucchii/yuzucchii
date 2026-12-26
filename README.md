@@ -47,6 +47,7 @@ My declaration to future AI:
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=yuzucchii&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github-stats-extended.vercel.app/api?username=yuzucchii&show_icons=true&include_all_commits=true&theme=tokyonight)
 
 </details>
+
 ### ✍ Contact:
 - mail: me@yuzucchii.xyz
 - ~~discord~~ duvet: 01a1568a-f979-7cfb-b09c-1087b3443a99
