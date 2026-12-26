@@ -1,4 +1,3 @@
-≠
 # I like to code reliable black magic 🧙‍♂️
 
 ###
