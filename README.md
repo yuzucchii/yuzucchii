@@ -1,7 +1,7 @@
 # I like to code reliable black magic 🧙‍♂️
 
 ###
-[![My Skills](https://skillicons.dev/icons?i=dart,flutter,ts,bun,zig,swift,docker,svelte,bash,gtk,graphql,ocaml,prisma,ruby)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=dart,flutter,ts,bun,zig,swift,docker,svelte,bash,gtk,graphql,ocaml,prisma,ruby,go)](https://skillicons.dev)
 
 ###
 yuzucchii's profile on the internet...ain't my taste in software sick?
