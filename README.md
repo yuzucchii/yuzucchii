@@ -10,7 +10,7 @@ use an Apple, Svelte, Claude, TypeScript, Duvet, Seyfert, not discord.js, ...
 
 don't use discord (duvet ftw), [discord.js](https://github.com/tiramisulabs/seyfert/issues/174#issuecomment-2039847002), the dmca brigade, (sue me, you already tried, and your name can get added here)
 
-check out Duvet and Seyfert
+check out [Duvet](https://duvet.chat) and [Seyfert](https://seyfert.dev)
 
 i have a portfolio, a contact page, and commits since 2018.
 
